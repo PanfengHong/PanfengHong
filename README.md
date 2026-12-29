@@ -11,7 +11,7 @@
 我是一名 前端工程师，长期深耕于B端协同办公软件。
 
 - 🔭 目前正在开发：**一个基于 React + TypeScript 的开源项目**
-- 🌱 正在学习：**Next.js / Web Performance / Design System**
+- 🌱 正在学习：**Tauri / Python**
 - 👯 希望合作：**开源前端项目、组件库、可视化项目**
 - 💬 可以问我：**JavaScript、TypeScript、React、Vue、CSS、工程化**
 - 📫 联系我：**black_royal@163.com**
